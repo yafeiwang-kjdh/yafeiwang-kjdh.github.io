@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="{{ '/assets/css/institutions.css' | relative_url }}">
+<section id="collaborating-institutions" aria-labelledby="institutions-heading">
+  <h2 id="institutions-heading">Collaborating Institutions</h2>
+  <p class="institutions-note">Institutions represented by my research collaborators.</p>
+  <ul class="institutions-grid">
+    {% for institution in site.data.institutions.institutions %}
+      <li><a href="{{ institution.url }}">{{ institution.name }}</a></li>
+    {% endfor %}
+  </ul>
+</section>

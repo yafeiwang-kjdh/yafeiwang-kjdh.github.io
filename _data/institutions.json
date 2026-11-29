@@ -1,0 +1,45 @@
+{
+  "note": "Derived from collaborators.yml affiliations, deduplicated in first-appearance order. Includes dual affiliations. These are collaborators institutions, not claims of formal institutional partnerships. Preserve collaborator ordering independently.",
+  "institutions": [
+    {
+      "name": "Southeast University",
+      "url": "https://www.seu.edu.cn/"
+    },
+    {
+      "name": "University of Luxembourg",
+      "url": "https://www.uni.lu/"
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "url": "https://www.kth.se/"
+    },
+    {
+      "name": "EURECOM",
+      "url": "https://www.eurecom.fr/"
+    },
+    {
+      "name": "University of Kent",
+      "url": "https://www.kent.ac.uk/"
+    },
+    {
+      "name": "Singapore University of Technology and Design",
+      "url": "https://www.sutd.edu.sg/"
+    },
+    {
+      "name": "University of Surrey",
+      "url": "https://www.surrey.ac.uk/"
+    },
+    {
+      "name": "National and Kapodistrian University of Athens",
+      "url": "https://www.uoa.gr/"
+    },
+    {
+      "name": "University of Bologna",
+      "url": "https://www.unibo.it/"
+    },
+    {
+      "name": "Hohai University",
+      "url": "https://www.hhu.edu.cn/"
+    }
+  ]
+}

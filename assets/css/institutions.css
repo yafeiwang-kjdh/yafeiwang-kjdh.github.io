@@ -1,0 +1,10 @@
+#collaborating-institutions { margin: 2.5rem 0 3rem; }
+#collaborating-institutions .institutions-note { font-size: .875rem; margin-bottom: 1.25rem; }
+#collaborating-institutions .institutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.75rem; list-style: none; padding: 0; margin: 0; }
+#collaborating-institutions .institutions-grid li { display: flex; border-top: 1px solid var(--global-divider-color); min-width: 0; }
+#collaborating-institutions .institutions-grid a { display: flex; align-items: center; width: 100%; padding: 1rem .5rem; min-height: 5rem; font-size: 1rem; font-weight: 500; line-height: 1.5; color: var(--global-text-color); text-decoration: none; border-radius: 3px; transition: background-color .18s ease, color .18s ease; }
+#collaborating-institutions .institutions-grid a:hover, #collaborating-institutions .institutions-grid a:focus-visible { color: var(--global-theme-color); background-color: rgba(116, 44, 60, .07); }
+#collaborating-institutions .institutions-grid a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
+@media (max-width: 767px) { #collaborating-institutions .institutions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1rem; } }
+@media (max-width: 479px) { #collaborating-institutions .institutions-grid { grid-template-columns: 1fr; } #collaborating-institutions .institutions-grid a { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { #collaborating-institutions .institutions-grid a { transition: none; } }
