@@ -1,0 +1,171 @@
+[
+  {
+    "key": "wang035",
+    "title": "Multi-LEO Satellite Cooperative Transmission: A Spatial-Temporal-Frequency Perspective",
+    "source_url": "https://ieeexplore.ieee.org/document/11400620",
+    "pdf_page": 3,
+    "crop_points": [
+      40,
+      35,
+      558,
+      277
+    ],
+    "image": "wang035.png"
+  },
+  {
+    "key": "wang036",
+    "title": "Multi-Satellite Coordinated Beam Hopping for Interference Mitigation Under Tilted Beam Effects: A Graph-Theoretic Approach",
+    "source_url": "https://ieeexplore.ieee.org/document/11449148",
+    "pdf_page": 2,
+    "crop_points": [
+      49,
+      45,
+      300,
+      188
+    ],
+    "image": "wang036.png"
+  },
+  {
+    "key": "wang039",
+    "title": "Generative Actor-Critic with Soft Bridge Policies",
+    "source_url": "https://arxiv.org/pdf/2605.08733",
+    "pdf_page": 3,
+    "crop_points": [
+      65,
+      55,
+      550,
+      190
+    ],
+    "image": "wang039.png"
+  },
+  {
+    "key": "wang040",
+    "title": "Semantic Communication for Multi-Satellite Massive MIMO Transmission: A Mixture of Cooperative Modes Framework",
+    "source_url": "https://arxiv.org/pdf/2605.09013",
+    "pdf_page": 5,
+    "crop_points": [
+      49,
+      48,
+      563,
+      322
+    ],
+    "image": "wang040.png"
+  },
+  {
+    "key": "wang041",
+    "title": "Toward Alias-Free Channel Extrapolation in Upper Mid-Band Systems: A Spatial-Frequency-Temporal Tensor Learning Approach",
+    "source_url": "https://arxiv.org/pdf/2607.24330",
+    "pdf_page": 8,
+    "crop_points": [
+      49,
+      48,
+      563,
+      242
+    ],
+    "image": "wang041.png"
+  },
+  {
+    "key": "wang042",
+    "title": "Toward Secure Communications for a UAV Swarm with Movable Antennas in SAGIN: CKM-Enabled Multi-Agent Reinforcement Learning Framework",
+    "source_url": "https://arxiv.org/pdf/2608.27973",
+    "pdf_page": 3,
+    "crop_points": [
+      49,
+      48,
+      300,
+      218
+    ],
+    "image": "wang042.png"
+  },
+  {
+    "key": "wang043",
+    "title": "Robust Decentralized Multi-Satellite Massive MIMO Transmission via Knowledge Distillation",
+    "source_url": "https://arxiv.org/pdf/2608.29620",
+    "pdf_page": 6,
+    "crop_points": [
+      49,
+      48,
+      300,
+      223
+    ],
+    "image": "wang043.png"
+  },
+  {
+    "key": "wang044",
+    "title": "Accelerate Symbol-Level Precoding Using Tensor Equivariant Neural Network",
+    "source_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11587239",
+    "pdf_page": 4,
+    "crop_points": [
+      325,
+      48,
+      563,
+      206
+    ],
+    "image": "wang044.png"
+  },
+  {
+    "key": "wang046",
+    "title": "Achieving Constant-Envelope Waveform in CP-OFDMA Framework",
+    "source_url": null,
+    "pdf_page": 4,
+    "crop_points": [
+      49,
+      48,
+      563,
+      189
+    ],
+    "image": "wang046.png"
+  },
+  {
+    "key": "wang048",
+    "title": "Deep Learning-Based Joint Uplink-Downlink Channel Estimation for Upper Mid-Band Massive MIMO Systems",
+    "source_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11586925",
+    "pdf_page": 3,
+    "crop_points": [
+      312,
+      48,
+      563,
+      130
+    ],
+    "image": "wang048.png"
+  },
+  {
+    "key": "wang049",
+    "title": "Symbol-level precoding with microwave linear analog computers (MiLACs): Performance limits and stem-connected hardware design",
+    "source_url": "https://arxiv.org/pdf/2611.33651",
+    "pdf_page": 3,
+    "crop_points": [
+      49,
+      48,
+      563,
+      208
+    ],
+    "image": "wang049.png"
+  },
+  {
+    "key": "wang050",
+    "title": "Satellite intelligence: Distributed training, collaborative inference, and LLM adaptation in LEO constellation",
+    "source_url": "https://arxiv.org/pdf/2610.35282",
+    "pdf_page": 5,
+    "crop_points": [
+      312,
+      48,
+      563,
+      202
+    ],
+    "image": "wang050.png"
+  },
+  {
+    "key": "wang051",
+    "title": "Movable antenna aided robust wireless transmission: From model-based optimization to scalable reinforcement learning",
+    "source_url": "https://arxiv.org/pdf/2611.04433",
+    "pdf_page": 7,
+    "crop_points": [
+      49,
+      48,
+      563,
+      315
+    ],
+    "image": "wang051.png"
+  }
+]
