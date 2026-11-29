@@ -3,43 +3,63 @@
   "institutions": [
     {
       "name": "Southeast University",
-      "url": "https://www.seu.edu.cn/"
+      "url": "https://www.seu.edu.cn/",
+      "logo": "/assets/img/institutions/seu.png",
+      "logo_source": "Existing website institution asset"
     },
     {
       "name": "University of Luxembourg",
-      "url": "https://www.uni.lu/"
+      "url": "https://www.uni.lu/",
+      "logo": "/assets/img/institutions/snt.png",
+      "logo_source": "Existing website institution asset"
     },
     {
       "name": "KTH Royal Institute of Technology",
-      "url": "https://www.kth.se/"
+      "url": "https://www.kth.se/",
+      "logo": "/assets/img/institutions/kth.png",
+      "logo_source": "https://www.kth.se/polopoly_fs/1.1273722.1692876353!/image/apple-touch-icon-KTH-logo-180x180.png"
     },
     {
       "name": "EURECOM",
-      "url": "https://www.eurecom.fr/"
+      "url": "https://www.eurecom.fr/",
+      "logo": "/assets/img/institutions/eurecom.png",
+      "logo_source": "https://www.eurecom.fr/themes/custom/eurecom/images/EURECOM_logo_250x118.png"
     },
     {
       "name": "University of Kent",
-      "url": "https://www.kent.ac.uk/"
+      "url": "https://www.kent.ac.uk/",
+      "logo": "/assets/img/institutions/kent.svg",
+      "logo_source": "https://www.kent.ac.uk/"
     },
     {
       "name": "Singapore University of Technology and Design",
-      "url": "https://www.sutd.edu.sg/"
+      "url": "https://www.sutd.edu.sg/",
+      "logo": "/assets/img/institutions/sutd.png",
+      "logo_source": "https://www.sutd.edu.sg/wp-content/uploads/2024/10/SUTDLogo_Dark@2x.png"
     },
     {
       "name": "University of Surrey",
-      "url": "https://www.surrey.ac.uk/"
+      "url": "https://www.surrey.ac.uk/",
+      "logo": "/assets/img/institutions/surrey.svg",
+      "logo_source": "https://www.surrey.ac.uk/themes/custom/surrey_2024/dist/images/uos-logo.svg"
     },
     {
       "name": "National and Kapodistrian University of Athens",
-      "url": "https://www.uoa.gr/"
+      "url": "https://www.uoa.gr/",
+      "logo": "/assets/img/institutions/athens.png",
+      "logo_source": "https://en.uoa.gr/fileadmin/user_upload/Banners/190_logo_UOA_CYAN_left_ENG_w322.png"
     },
     {
       "name": "University of Bologna",
-      "url": "https://www.unibo.it/"
+      "url": "https://www.unibo.it/",
+      "logo": "/assets/img/institutions/bologna.png",
+      "logo_source": "https://www.unibo.it/en/++theme++unibotheme.portale/img/header/sigillo1x_xl.png?v=2"
     },
     {
       "name": "Hohai University",
-      "url": "https://www.hhu.edu.cn/"
+      "url": "https://www.hhu.edu.cn/",
+      "logo": "/assets/img/institutions/hohai.svg",
+      "logo_source": "https://www.hhu.edu.cn/_upload/tpl/05/df/1503/template1503/images/logod.svg"
     }
   ]
 }

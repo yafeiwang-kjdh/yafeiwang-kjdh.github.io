@@ -4,7 +4,10 @@
   <p class="institutions-note">Institutions represented by my research collaborators.</p>
   <ul class="institutions-grid">
     {% for institution in site.data.institutions.institutions %}
-      <li><a href="{{ institution.url }}">{{ institution.name }}</a></li>
+      <li><a href="{{ institution.url }}">
+        <span class="institution-logo"><img src="{{ institution.logo | relative_url }}" alt="" loading="lazy" width="180" height="80"></span>
+        <span class="institution-name">{{ institution.name }}</span>
+      </a></li>
     {% endfor %}
   </ul>
 </section>
