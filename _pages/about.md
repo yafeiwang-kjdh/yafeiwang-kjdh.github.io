@@ -35,7 +35,14 @@ Contact: [wangyf@seu.edu.cn](mailto:wangyf@seu.edu.cn) · [LinkedIn](https://www
 {% include research_metrics.liquid %}
 
 <h2>Selected Publications</h2>
-<div class="publications">{% bibliography --query @*[selected=true] %}</div>
+<!-- Curated order: JSAC, TENN TWC, MSMS TCOM, multi-LEO magazine, soft-demodulation TWC. -->
+<div class="publications" id="selected-publications">
+{% bibliography --query @*[key=wang033] --group_by none %}
+{% bibliography --query @*[key=wang028] --group_by none %}
+{% bibliography --query @*[key=wang032] --group_by none %}
+{% bibliography --query @*[key=wang035] --group_by none %}
+{% bibliography --query @*[key=wang010] --group_by none %}
+</div>
 <h2 id="papers">Publications</h2>
 <p><a href="/publications/">All Papers →</a> · <a href="/first-author/">First-Author Publications →</a></p>
 

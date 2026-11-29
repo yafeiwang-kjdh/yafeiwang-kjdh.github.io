@@ -42,7 +42,6 @@
   html = {/publications/2022-12-01-weighted-mmse-precoding-for-constructive-interference-region/},
   bibtex_show = {true},
   firstauthor = {true},
-  selected = {true},
   abstract = {In this letter, we propose a symbol-level precoding (SLP) design that aims to minimize the weighted mean square error between the received signal and the constellation point located in the constructive interference region (CIR). Unlike most existing SLP schemes that rely on channel state information (CSI) only, the proposed scheme exploits both CSI and the distribution information of the noise to achieve improved performance. We firstly propose a simple generic description of CIR that facilitates the subsequent SLP design. Such an objective can further be formulated as a nonnegative least squares (NNLS) problem, which can be solved efficiently by the active-set algorithm. Furthermore, the weighted minimum mean square error (WMMSE) precoding and the existing SLP can be easily verified as special cases of the proposed scheme. Finally, simulation results show that the proposed precoding outperforms the state-of-the-art SLP schemes in full signal-to-noise ratio ranges in both uncoded and coded systems without additional complexity over conventional SLP.},
   doi = {10.1109/LWC.2022.3211731},
   pdf = {https://arxiv.org/pdf/2210.00167},
@@ -172,6 +171,7 @@
 
 @article{wang010,
   month = {10},
+  selected = {true},
   title = {Soft Demodulator for Symbol-Level Precoding in Coded Multiuser MISO Systems},
   author = {Wang, Yafei and Hou, Hongwei and Wang, Wenjin and Yi, Xinping and Jin, Shi},
   sortdate = {2024-10-01},
@@ -274,7 +274,6 @@
   sortdate = {2026-09-08},
   html = {/publications/2025-05-13-extract-the-best-discard-the-rest-csi-feedback-with-offline-large-ai-models/},
   bibtex_show = {true},
-  selected = {true},
   abstract = {Large AI models (LAMs) have shown strong potential in wireless communication tasks, but their practical deployment remains hindered by latency and computational constraints. In this work, we focus on the challenge of integrating LAMs into channel state information (CSI) feedback for frequency-division duplex (FDD) massive multiple-intput multiple-output (MIMO) systems. To this end, we propose two offline frameworks, namely site-specific LAM-enhanced CSI feedback (SSLCF) and multi-scenario LAM-enhanced CSI feedback (MSLCF), that incorporate LAMs into the codebook-based CSI feedback paradigm without requiring real-time inference. Specifically, SSLCF generates a site-specific enhanced codebook through fine-tuning on locally collected CSI data, while MSLCF improves generalization by pre-generating a set of environment-aware codebooks. Both of these frameworks build upon the LAM with vision-based backbone, which is pre-trained on large-scale image datasets and fine-tuned with CSI data to generate customized codebooks. This resulting network named LVM4CF captures the structural similarity between CSI and image, allowing the LAM to refine codewords tailored to the specific environments. To optimize the codebook refinement capability of LVM4CF under both single- and dual-side deployment modes, we further propose corresponding training and inference algorithms. Simulation results show that our frameworks significantly outperform existing schemes in both reconstruction accuracy and system throughput, without introducing additional inference latency or computational overhead. These results also support the core design methodology of our proposed frameworks, extracting the best and discarding the rest, as a promising pathway for integrating LAMs into future wireless systems.},
   pdf = {https://arxiv.org/pdf/2505.08566},
   preview = {wang015.jpg},
@@ -503,13 +502,13 @@
 
 @article{wang028,
   month = {12},
+  selected = {true},
   title = {Toward Unified AI Models for MU-MIMO Communications: A Tensor Equivariance Framework},
   author = {Wang, Yafei and Hou, Hongwei and Yi, Xinping and Wang, Wenjin and Jin, Shi},
   sortdate = {2025-12-01},
   html = {/publications/2025-12-01-toward-unified-ai-models-for-mu-mimo-communications-a-tensor-equivariance-framework/},
   bibtex_show = {true},
   firstauthor = {true},
-  selected = {true},
   abstract = {In this paper, we propose a unified framework based on equivariance for the design of artificial intelligence (AI)-assisted technologies in multi-user multiple-input-multiple-output (MU-MIMO) systems. We first provide definitions of multidimensional equivariance, high-order equivariance, and multidimensional invariance (referred to collectively as tensor equivariance). On this basis, by investigating the design of precoding and user scheduling, which are key techniques in MU-MIMO systems, we delve deeper into revealing tensor equivariance of the mappings from channel information to optimal precoding tensors, precoding auxiliary tensors, and scheduling indicators, respectively. To model mappings with tensor equivariance, we propose a series of plug-and-play tensor equivariant neural network (TENN) modules, where the computation involving intricate parameter sharing patterns is transformed into concise tensor operations. Building upon TENN modules, we propose the unified tensor equivariance framework that can be applicable to various communication tasks, based on which we easily accomplish the design of corresponding AI-assisted precoding and user scheduling schemes. Simulation results show that the proposed methods achieve near-optimal performance with significantly lower complexity and strong generalization across multiple dimensions. For instance, the NN trained for precoding with 8 users provides satisfactory performance in a 10-user scenario. This validates the superiority of TENN modules and the unified framework.},
   pdf = {https://arxiv.org/pdf/2406.09022},
   code = {https://github.com/ZJSXYZ/TENN},
@@ -576,6 +575,7 @@
 }
 
 @article{wang032,
+  selected = {true},
   title = {Multi-Satellite Multi-Stream Beamspace Massive MIMO Transmission},
   author = {Wang, Yafei and Zhu, Yiming and Ha, Vu Nguyen and Wang, Wenjin and Ding, Rui and Chatzinotas, Symeon and Ottersten, Björn},
   sortdate = {2026-10-13},
@@ -594,13 +594,13 @@
 }
 
 @article{wang033,
+  selected = {true},
   title = {Statistical CSI-Based Distributed Precoding Design for OFDM-Cooperative Multi-Satellite Systems},
   author = {Wang, Yafei and Ha, Vu Nguyen and Ntontin, Konstantinos and Yan, Hong and Wang, Wenjin and Chatzinotas, Symeon and Ottersten, Björn},
   sortdate = {2026-01-05},
   html = {/publications/2026-01-05-statistical-csi-based-distributed-precoding-design-for-ofdm-cooperative-multi-satellite-systems/},
   bibtex_show = {true},
   firstauthor = {true},
-  selected = {true},
   abstract = {This paper investigates the design of distributed precoding for multi-satellite massive MIMO transmissions. We first conduct a detailed analysis of the transceiver model, in which delay and Doppler precompensation is introduced to ensure coherent transmission. In this analysis, we examine the impact of precompensation errors on the transmission model, emphasize the near-independence of inter-satellite interference, and ultimately derive the received signal model. Based on such signal model, we formulate an approximate expected rate maximization problem that considers both statistical channel state information (sCSI) and compensation errors. Unlike conventional approaches that recast such problems as weighted minimum mean square error (WMMSE) minimization, we demonstrate that this transformation fails to maintain equivalence in the considered scenario. To address this, we introduce an equivalent covariance decomposition-based WMMSE (CDWMMSE) formulation derived based on channel covariance matrix decomposition. Taking advantage of the channel characteristics, we develop a low-complexity decomposition method and propose an optimization algorithm. To further reduce computational complexity, we introduce a model-driven scalable deep learning (DL) approach that leverages the equivariance of the mapping from sCSI to the unknown variables in the optimal closed-form solution, enhancing performance through novel dense Transformer network and scaling-invariant loss function design. Simulation results validate the effectiveness and robustness of the proposed method in some practical scenarios. We also demonstrate that the DL approach can adapt to dynamic settings with varying numbers of users and satellites.},
   pdf = {https://arxiv.org/pdf/2505.08038},
   preview = {wang033.jpg},
@@ -631,6 +631,7 @@
 
 @article{wang035,
   month = {06},
+  selected = {true},
   title = {Multi-LEO Satellite Cooperative Transmission: A Spatial-Temporal-Frequency Perspective},
   author = {Wang, Yafei and Xu, Xiaofan and Zhu, Yiming and Wang, Wenjin and Ding, Rui and Chatzinotas, Symeon and Ottersten, Björn},
   sortdate = {2026-06-01},
