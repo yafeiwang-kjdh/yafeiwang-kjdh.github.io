@@ -6,7 +6,7 @@ nav: true
 nav_order: 2
 ---
 
-My first- and co-first-authored publications include 9 journal articles—IEEE JSAC (1), TWC (3), TCOM (1), IEEE Wireless Communications (1), WCL (2), and TVT (1)—along with 2 conference papers and 1 preprint.
+My first- and co-first-authored publications include 9 journal articles—IEEE JSAC (1), TWC (3), TCOM (1), IEEE Wireless Communications (1), WCL (2), and TVT (1)—along with 2 conference papers and 2 preprints.
 
 ## Journal Articles
 
@@ -25,6 +25,7 @@ My first- and co-first-authored publications include 9 journal articles—IEEE J
 ## Preprints
 
 <div class="publications">
+{% bibliography --query @*[key=wang049] %}
 {% bibliography --query @*[key=wang040] %}
 </div>
 

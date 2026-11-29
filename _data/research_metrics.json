@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-29",
   "scholar_url": "https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en",
-  "scholar_paper_count": 51,
+  "scholar_paper_count": 52,
   "undated_count": 1,
-  "citations": 347,
+  "citations": 356,
   "scope": "Google Scholar records including preprints and submissions. Exclude the alternate-title XL-MIMO duplicate. Include undated SMPE in the total only, not in an invented publication year.",
   "yearly": [
     {
@@ -40,21 +40,26 @@
     },
     {
       "year": 2026,
-      "papers_including_preprints": 23,
+      "papers_including_preprints": 24,
       "published": 14,
       "first_or_cofirst": 3,
       "other_authorship": 11,
-      "citations": 247
+      "citations": 256
     }
   ],
-  "source": "CV_PostDoc/figures/publication_metrics/research_metrics_data.json; saved Google Scholar snapshot dated 2026-11-25. Annual citations supplied by the user in the CV metrics workflow.",
+  "source": "CV_PostDoc/figures/publication_metrics/research_metrics_data.json and user-supplied Google Scholar snapshot, 2026-11-29.",
   "charts": [
     {
       "id": "papers",
       "title": "Papers by Year",
       "key": "papers_including_preprints",
       "max": 30,
-      "ticks": [0, 10, 20, 30],
+      "ticks": [
+        0,
+        10,
+        20,
+        30
+      ],
       "kind": "bar"
     },
     {
@@ -62,10 +67,16 @@
       "title": "Citations by Year",
       "key": "citations",
       "max": 300,
-      "ticks": [0, 100, 200, 300],
+      "ticks": [
+        0,
+        100,
+        200,
+        300
+      ],
       "kind": "line"
     }
   ],
-  "h_index": 11,
-  "i10_index": 16
+  "h_index": 12,
+  "i10_index": 16,
+  "annual_citations_as_of": "2026-11-29"
 }

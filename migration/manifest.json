@@ -183,10 +183,10 @@
     "key": "wang021",
     "title": "Unlocking Symbol-Level Precoding Efficiency Through Tensor Equivariant Neural Network",
     "url": "/publications/2025-10-02-unlocking-symbol-level-precoding-efficiency-through-tensor-equivariant-neural-network/",
-    "group": "Preprints",
+    "group": "Journal Articles",
     "first": false,
     "cofirst": false,
-    "sortdate": "2025-10-02"
+    "sortdate": "2026-10-01"
   },
   {
     "key": "wang022",
@@ -345,10 +345,10 @@
     "key": "wang039",
     "title": "Generative Actor-Critic with Soft Bridge Policies",
     "url": "/publications/2026-05-09-arxiv-2605.08733/",
-    "group": "Preprints",
+    "group": "Conference Papers",
     "first": false,
     "cofirst": false,
-    "sortdate": "2026-05-09"
+    "sortdate": "2026-12-01"
   },
   {
     "key": "wang040",
@@ -430,5 +430,32 @@
     "first": false,
     "cofirst": false,
     "sortdate": "2026-05-24"
+  },
+  {
+    "key": "wang049",
+    "title": "Symbol-level precoding with microwave linear analog computers (MiLACs): Performance limits and stem-connected hardware design",
+    "url": "/publications/arxiv-2611.33651/",
+    "group": "Preprints",
+    "first": true,
+    "cofirst": false,
+    "sortdate": "2026-11-01"
+  },
+  {
+    "key": "wang050",
+    "title": "Satellite intelligence: Distributed training, collaborative inference, and LLM adaptation in LEO constellation",
+    "url": "/publications/arxiv-2610.35282/",
+    "group": "Preprints",
+    "first": false,
+    "cofirst": false,
+    "sortdate": "2026-10-01"
+  },
+  {
+    "key": "wang051",
+    "title": "Movable antenna aided robust wireless transmission: From model-based optimization to scalable reinforcement learning",
+    "url": "/publications/arxiv-2611.04433/",
+    "group": "Preprints",
+    "first": false,
+    "cofirst": false,
+    "sortdate": "2026-11-01"
   }
 ]
