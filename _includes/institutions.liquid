@@ -1,11 +1,11 @@
-<link rel="stylesheet" href="{{ '/assets/css/institutions.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/institutions.css' | relative_url }}?v=20261130-compact">
 <section id="collaborating-institutions" aria-labelledby="institutions-heading">
   <h2 id="institutions-heading">Collaborating Institutions</h2>
   <p class="institutions-note">Institutions represented by my research collaborators.</p>
   <ul class="institutions-grid">
     {% for institution in site.data.institutions.institutions %}
       <li><a href="{{ institution.url }}">
-        <span class="institution-logo"><img src="{{ institution.logo | relative_url }}" alt="" loading="lazy" width="180" height="80"></span>
+        <span class="institution-logo">{% if institution.logo %}<img src="{{ institution.logo | relative_url }}" alt="" loading="lazy">{% else %}<span class="institution-text-mark">China<br>Mobile</span>{% endif %}</span>
         <span class="institution-name">{{ institution.name }}</span>
       </a></li>
     {% endfor %}

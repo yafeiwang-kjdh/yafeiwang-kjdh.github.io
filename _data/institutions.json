@@ -1,65 +1,412 @@
 {
-  "note": "Derived from collaborators.yml affiliations, deduplicated in first-appearance order. Includes dual affiliations. These are collaborators institutions, not claims of formal institutional partnerships. Preserve collaborator ordering independently.",
+  "note": "Sort by verified distinct coauthored paper count descending; within equal counts use QS 2027 World University Rankings ascending. Missing overall ranks follow ranked institutions, preserving prior order. Unknown paper counts are null, not zero, and appear last. One paper counts once per institution. Do not change Research Collaborators order.",
   "institutions": [
     {
       "name": "Southeast University",
       "url": "https://www.seu.edu.cn/",
       "logo": "/assets/img/institutions/seu.png",
-      "logo_source": "Existing website institution asset"
+      "logo_source": "Existing website institution asset",
+      "paper_keys": [
+        "wang001",
+        "wang002",
+        "wang003",
+        "wang004",
+        "wang005",
+        "wang006",
+        "wang007",
+        "wang008",
+        "wang009",
+        "wang010",
+        "wang011",
+        "wang012",
+        "wang013",
+        "wang014",
+        "wang015",
+        "wang016",
+        "wang017",
+        "wang018",
+        "wang019",
+        "wang020",
+        "wang021",
+        "wang022",
+        "wang023",
+        "wang024",
+        "wang025",
+        "wang026",
+        "wang027",
+        "wang028",
+        "wang029",
+        "wang030",
+        "wang031",
+        "wang032",
+        "wang033",
+        "wang034",
+        "wang035",
+        "wang036",
+        "wang037",
+        "wang038",
+        "wang039",
+        "wang040",
+        "wang041",
+        "wang042",
+        "wang043",
+        "wang044",
+        "wang046",
+        "wang048",
+        "wang049",
+        "wang050",
+        "wang051"
+      ],
+      "verified_paper_count": 49,
+      "qs_2027_rank": 335,
+      "previous_order": 0
+    },
+    {
+      "name": "Purple Mountain Laboratories",
+      "url": "https://www.pmlabs.com.cn/",
+      "logo": "/assets/img/institutions/pml.png",
+      "logo_source": "https://www.gfnds.com/uploads/20210529/93273b0a6cdefba4b1326874cc3361d2.png",
+      "collaboration_source": "Confirmed by website owner on 2026-11-29",
+      "paper_keys": [
+        "wang003",
+        "wang004",
+        "wang005",
+        "wang006",
+        "wang007",
+        "wang008",
+        "wang009",
+        "wang010",
+        "wang011",
+        "wang012",
+        "wang013",
+        "wang014",
+        "wang015",
+        "wang016",
+        "wang017",
+        "wang018",
+        "wang019",
+        "wang020",
+        "wang021",
+        "wang022",
+        "wang023",
+        "wang024",
+        "wang025",
+        "wang026",
+        "wang028",
+        "wang029",
+        "wang030",
+        "wang031",
+        "wang032",
+        "wang033",
+        "wang034",
+        "wang035",
+        "wang036",
+        "wang037",
+        "wang038",
+        "wang040",
+        "wang041",
+        "wang042",
+        "wang043",
+        "wang044",
+        "wang046",
+        "wang048",
+        "wang049",
+        "wang050",
+        "wang051"
+      ],
+      "verified_paper_count": 45,
+      "qs_2027_rank": null,
+      "previous_order": 11
     },
     {
       "name": "University of Luxembourg",
       "url": "https://www.uni.lu/",
       "logo": "/assets/img/institutions/snt.png",
-      "logo_source": "Existing website institution asset"
-    },
-    {
-      "name": "KTH Royal Institute of Technology",
-      "url": "https://www.kth.se/",
-      "logo": "/assets/img/institutions/kth.png",
-      "logo_source": "https://www.kth.se/polopoly_fs/1.1273722.1692876353!/image/apple-touch-icon-KTH-logo-180x180.png"
-    },
-    {
-      "name": "EURECOM",
-      "url": "https://www.eurecom.fr/",
-      "logo": "/assets/img/institutions/eurecom.png",
-      "logo_source": "https://www.eurecom.fr/themes/custom/eurecom/images/EURECOM_logo_250x118.png"
-    },
-    {
-      "name": "University of Kent",
-      "url": "https://www.kent.ac.uk/",
-      "logo": "/assets/img/institutions/kent.svg",
-      "logo_source": "https://www.kent.ac.uk/"
-    },
-    {
-      "name": "Singapore University of Technology and Design",
-      "url": "https://www.sutd.edu.sg/",
-      "logo": "/assets/img/institutions/sutd.png",
-      "logo_source": "https://www.sutd.edu.sg/wp-content/uploads/2024/10/SUTDLogo_Dark@2x.png"
+      "logo_source": "Existing website institution asset",
+      "paper_keys": [
+        "wang003",
+        "wang014",
+        "wang015",
+        "wang018",
+        "wang020",
+        "wang021",
+        "wang023",
+        "wang024",
+        "wang029",
+        "wang031",
+        "wang032",
+        "wang033",
+        "wang035",
+        "wang037",
+        "wang038",
+        "wang040",
+        "wang041",
+        "wang043",
+        "wang044",
+        "wang048",
+        "wang050",
+        "wang051"
+      ],
+      "verified_paper_count": 22,
+      "qs_2027_rank": 376,
+      "previous_order": 1
     },
     {
       "name": "University of Surrey",
       "url": "https://www.surrey.ac.uk/",
       "logo": "/assets/img/institutions/surrey.svg",
-      "logo_source": "https://www.surrey.ac.uk/themes/custom/surrey_2024/dist/images/uos-logo.svg"
+      "logo_source": "https://www.surrey.ac.uk/themes/custom/surrey_2024/dist/images/uos-logo.svg",
+      "paper_keys": [
+        "wang016",
+        "wang022",
+        "wang036"
+      ],
+      "verified_paper_count": 3,
+      "qs_2027_rank": 246,
+      "previous_order": 6
     },
     {
-      "name": "National and Kapodistrian University of Athens",
-      "url": "https://www.uoa.gr/",
-      "logo": "/assets/img/institutions/athens.png",
-      "logo_source": "https://en.uoa.gr/fileadmin/user_upload/Banners/190_logo_UOA_CYAN_left_ENG_w322.png"
+      "name": "EURECOM",
+      "url": "https://www.eurecom.fr/",
+      "logo": "/assets/img/institutions/eurecom.png",
+      "logo_source": "https://www.eurecom.fr/themes/custom/eurecom/images/EURECOM_logo_250x118.png",
+      "paper_keys": [
+        "wang019",
+        "wang025",
+        "wang034"
+      ],
+      "verified_paper_count": 3,
+      "qs_2027_rank": null,
+      "previous_order": 3
+    },
+    {
+      "name": "King Abdullah University of Science and Technology (KAUST)",
+      "url": "https://www.kaust.edu.sa/",
+      "logo": "/assets/img/institutions/kaust.svg",
+      "logo_source": "https://www.kaust.edu.sa/ResourcePackages/KAUSTMain/assets/dist/images/kaust-logo.svg",
+      "country": "Kingdom of Saudi Arabia",
+      "collaboration_source": "Confirmed by website owner on 2026-11-29",
+      "paper_keys": [
+        "wang040",
+        "wang049",
+        "wang050"
+      ],
+      "verified_paper_count": 3,
+      "qs_2027_rank": null,
+      "previous_order": 10
+    },
+    {
+      "name": "China Mobile Research Institute",
+      "url": "https://www.chinamobile.com/",
+      "paper_keys": [
+        "wang026",
+        "wang027",
+        "wang046"
+      ],
+      "verified_paper_count": 3,
+      "qs_2027_rank": null,
+      "previous_order": 22
+    },
+    {
+      "name": "University of Hong Kong",
+      "url": "https://www.hku.hk/",
+      "logo": "/assets/img/institutions/hku.svg",
+      "logo_source": "https://www.hku.hk/adobe/dynamicmedia/deliver/dm-aid--afc8d43c-587a-43f0-b93c-26f8bd397e0e/logo-hku.svg.webp?width=208&preferwebp=true",
+      "paper_keys": [
+        "wang050"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 11,
+      "previous_order": 16
+    },
+    {
+      "name": "Fudan University",
+      "url": "https://www.fudan.edu.cn/",
+      "logo": "/assets/img/institutions/fudan.png",
+      "logo_source": "https://www.fudan.edu.cn/_upload/site/00/02/2/logo.png",
+      "paper_keys": [
+        "wang050"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 26,
+      "previous_order": 17
+    },
+    {
+      "name": "Yonsei University",
+      "url": "https://www.yonsei.ac.kr/",
+      "logo": "/assets/img/institutions/yonsei.png",
+      "logo_source": "https://www.yonsei.ac.kr/sites/en_sc/images/common/header_logo2.png",
+      "paper_keys": [
+        "wang042"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 42,
+      "previous_order": 15
+    },
+    {
+      "name": "University of British Columbia",
+      "url": "https://www.ubc.ca/",
+      "logo": "/assets/img/institutions/ubc.png",
+      "logo_source": "https://cdn.ubc.ca/clf/7.0.5/img/touch-icon-ipad-retina.png",
+      "paper_keys": [
+        "wang050"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 45,
+      "previous_order": 19
+    },
+    {
+      "name": "Zhejiang University",
+      "url": "https://www.zju.edu.cn/",
+      "logo": "/assets/img/institutions/zju.jpg",
+      "logo_source": "https://www.topuniversities.com/sites/default/files/profiles/logos/zhejiang-university_592560cf2aeae70239af4d37_large.jpg",
+      "paper_keys": [
+        "wang039"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 47,
+      "previous_order": 13
+    },
+    {
+      "name": "City University of Hong Kong",
+      "url": "https://www.cityu.edu.hk/",
+      "logo": "/assets/img/institutions/cityu.jpg",
+      "logo_source": "https://www.topuniversities.com/sites/default/files/profiles/logos/240301064743am994206logo-200x200.jpg",
+      "paper_keys": [
+        "wang050"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 52,
+      "previous_order": 18
+    },
+    {
+      "name": "Universiti Malaya",
+      "url": "https://www.um.edu.my/",
+      "logo": "/assets/img/institutions/um.png",
+      "logo_source": "https://www.um.edu.my/images/img-logo-UM.png",
+      "paper_keys": [
+        "wang050"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 56,
+      "previous_order": 20
     },
     {
       "name": "University of Bologna",
       "url": "https://www.unibo.it/",
       "logo": "/assets/img/institutions/bologna.png",
-      "logo_source": "https://www.unibo.it/en/++theme++unibotheme.portale/img/header/sigillo1x_xl.png?v=2"
+      "logo_source": "https://www.unibo.it/en/++theme++unibotheme.portale/img/header/sigillo1x_xl.png?v=2",
+      "paper_keys": [
+        "wang038"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 123,
+      "previous_order": 8
+    },
+    {
+      "name": "University of Liverpool",
+      "url": "https://www.liverpool.ac.uk/",
+      "logo": "/assets/img/institutions/liverpool.svg",
+      "logo_source": "https://www.liverpool.ac.uk/",
+      "paper_keys": [
+        "wang006"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 139,
+      "previous_order": 14
+    },
+    {
+      "name": "Singapore University of Technology and Design",
+      "url": "https://www.sutd.edu.sg/",
+      "logo": "/assets/img/institutions/sutd.png",
+      "logo_source": "https://www.sutd.edu.sg/wp-content/uploads/2024/10/SUTDLogo_Dark@2x.png",
+      "paper_keys": [
+        "wang042"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 266,
+      "previous_order": 5
+    },
+    {
+      "name": "National and Kapodistrian University of Athens",
+      "url": "https://www.uoa.gr/",
+      "logo": "/assets/img/institutions/athens.png",
+      "logo_source": "https://en.uoa.gr/fileadmin/user_upload/Banners/190_logo_UOA_CYAN_left_ENG_w322.png",
+      "paper_keys": [
+        "wang003"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": 402,
+      "previous_order": 7
+    },
+    {
+      "name": "Guangzhou University",
+      "url": "https://www.gzhu.edu.cn/",
+      "logo": "/assets/img/institutions/gzhu.jpg",
+      "logo_source": "https://www.gzhu.edu.cn/images/img70.jpg",
+      "collaboration_source": "Confirmed by website owner on 2026-11-29",
+      "paper_keys": [
+        "wang039"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": null,
+      "previous_order": 12
+    },
+    {
+      "name": "China Mobile Group Design Institute",
+      "url": "https://www.chinamobile.com/",
+      "paper_keys": [
+        "wang018"
+      ],
+      "verified_paper_count": 1,
+      "qs_2027_rank": null,
+      "previous_order": 23
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "url": "https://www.kth.se/",
+      "logo": "/assets/img/institutions/kth.png",
+      "logo_source": "https://www.kth.se/polopoly_fs/1.1273722.1692876353!/image/apple-touch-icon-KTH-logo-180x180.png",
+      "paper_keys": [],
+      "verified_paper_count": null,
+      "qs_2027_rank": 82,
+      "previous_order": 2
+    },
+    {
+      "name": "University of Kent",
+      "url": "https://www.kent.ac.uk/",
+      "logo": "/assets/img/institutions/kent.svg",
+      "logo_source": "https://www.kent.ac.uk/",
+      "paper_keys": [],
+      "verified_paper_count": null,
+      "qs_2027_rank": 415,
+      "previous_order": 4
     },
     {
       "name": "Hohai University",
       "url": "https://www.hhu.edu.cn/",
       "logo": "/assets/img/institutions/hohai.svg",
-      "logo_source": "https://www.hhu.edu.cn/_upload/tpl/05/df/1503/template1503/images/logod.svg"
+      "logo_source": "https://www.hhu.edu.cn/_upload/tpl/05/df/1503/template1503/images/logod.svg",
+      "paper_keys": [],
+      "verified_paper_count": null,
+      "qs_2027_rank": 1001,
+      "previous_order": 9,
+      "qs_rank_band": "1001-1200"
     }
-  ]
+  ],
+  "excluded_institutions": [
+    "China Satellite Network Group",
+    "Shanghai Satellite Network Research Institute",
+    "Peng Cheng Laboratory"
+  ],
+  "count_coverage": {
+    "reviewed": 49,
+    "total": 51,
+    "missing_papers": [
+      "wang045",
+      "wang047"
+    ],
+    "checked_on": "2026-11-30"
+  },
+  "qs_source": "https://www.econ.muni.cz/media/4280186/2027-qs-world-university-rankings.pdf"
 }

@@ -1,19 +1,31 @@
+/* Local horizontal layout: fixed logo area, natural image ratio, flexible name. */
 #collaborating-institutions { margin: 2.5rem 0 3rem; }
 #collaborating-institutions .institutions-note { font-size: .875rem; margin-bottom: 1.25rem; }
-#collaborating-institutions .institutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.75rem; list-style: none; padding: 0; margin: 0; }
+#collaborating-institutions .institutions-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.5rem; list-style: none; padding: 0; margin: 0; }
 #collaborating-institutions .institutions-grid li { display: flex; border-top: 1px solid var(--global-divider-color); min-width: 0; }
-#collaborating-institutions .institutions-grid a { display: flex; align-items: center; width: 100%; padding: 1rem .5rem; min-height: 5rem; font-size: 1rem; font-weight: 500; line-height: 1.5; color: var(--global-text-color); text-decoration: none; border-radius: 3px; transition: background-color .18s ease, color .18s ease; }
+#collaborating-institutions .institutions-grid a { display: flex; flex-direction: row; align-items: center; gap: 1rem; width: 100%; min-width: 0; padding: 1.1rem .35rem; min-height: 112px; font-size: .95rem; font-weight: 500; line-height: 1.45; color: var(--global-text-color); text-decoration: none; border-radius: 3px; transition: background-color .18s ease, color .18s ease; }
 #collaborating-institutions .institutions-grid a:hover, #collaborating-institutions .institutions-grid a:focus-visible { color: var(--global-theme-color); background-color: rgba(116, 44, 60, .07); }
 #collaborating-institutions .institutions-grid a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
-@media (max-width: 767px) { #collaborating-institutions .institutions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1rem; } }
-@media (max-width: 479px) { #collaborating-institutions .institutions-grid { grid-template-columns: 1fr; } #collaborating-institutions .institutions-grid a { min-height: 0; } }
+#collaborating-institutions .institution-logo { display: flex; align-items: center; justify-content: center; flex: 0 0 104px; width: 104px; height: 76px; padding: 6px; box-sizing: border-box; background: #fff; border-radius: 3px; }
+#collaborating-institutions .institution-logo img { display: block; width: auto; height: auto; max-width: 100%; max-height: 64px; object-fit: contain; flex: 0 1 auto; }
+#collaborating-institutions .institution-name { flex: 1 1 0; min-width: 0; overflow-wrap: normal; }
+#collaborating-institutions a[href="https://www.surrey.ac.uk/"] .institution-logo, #collaborating-institutions a[href="https://www.hhu.edu.cn/"] .institution-logo { background: transparent; }
+@media (max-width: 991px) { #collaborating-institutions .institutions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { #collaborating-institutions .institutions-grid { grid-template-columns: 1fr; } #collaborating-institutions .institutions-grid a { min-height: 100px; padding: .8rem .35rem; } }
 @media (prefers-reduced-motion: reduce) { #collaborating-institutions .institutions-grid a { transition: none; } }
 
-/* Keep official artwork at its original aspect ratio and color. */
-#collaborating-institutions .institutions-grid a { flex-direction: column; justify-content: flex-start; gap: .8rem; padding: 1.25rem .6rem; text-align: center; }
-#collaborating-institutions .institution-logo { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 220px; height: 100px; padding: 10px 15px; background: #fff; border-radius: 3px; }
-#collaborating-institutions .institution-logo img { display: block; width: 100%; height: 80px; object-fit: contain; }
-#collaborating-institutions .institution-name { max-width: 100%; }
-@media (max-width: 479px) { #collaborating-institutions .institutions-grid a { flex-direction: row; text-align: left; gap: 1rem; } #collaborating-institutions .institution-logo { width: 110px; height: 80px; padding: 8px; flex: 0 0 110px; } #collaborating-institutions .institution-logo img { height: 64px; } }
+/* Neutral gray marks without a backing panel. */
+#collaborating-institutions a[href="https://www.surrey.ac.uk/"] .institution-logo img, #collaborating-institutions a[href="https://www.hhu.edu.cn/"] .institution-logo img { filter: brightness(0) invert(.48); }
 
-#collaborating-institutions a[href="https://www.surrey.ac.uk/"] .institution-logo, #collaborating-institutions a[href="https://www.hhu.edu.cn/"] .institution-logo { background: #17354b; }
+/* Official white marks on blue backing; retain original artwork colors. */
+#collaborating-institutions a[href="https://www.surrey.ac.uk/"] .institution-logo { background: #17354b; }
+#collaborating-institutions a[href="https://www.hhu.edu.cn/"] .institution-logo { background: #004098; }
+#collaborating-institutions a[href="https://www.surrey.ac.uk/"] .institution-logo img, #collaborating-institutions a[href="https://www.hhu.edu.cn/"] .institution-logo img { filter: none; }
+
+/* Compact horizontal institution directory. */
+#collaborating-institutions .institutions-grid { gap: 0 1.1rem; }
+#collaborating-institutions .institutions-grid a { gap: .65rem; padding: .6rem .25rem; min-height: 80px; font-size: .875rem; line-height: 1.35; }
+#collaborating-institutions .institution-logo { flex-basis: 76px; width: 76px; height: 54px; padding: 4px; }
+#collaborating-institutions .institution-logo img { max-height: 46px; }
+#collaborating-institutions .institution-text-mark { font-size: .8rem; color: var(--global-text-color); text-align: center; }
+#collaborating-institutions a[href="https://www.fudan.edu.cn/"] .institution-logo { background: #17354b; }

@@ -46,6 +46,8 @@ Contact: [wangyf@seu.edu.cn](mailto:wangyf@seu.edu.cn) · [LinkedIn](https://www
 <h2 id="papers">Publications</h2>
 <p><a href="/publications/">All Papers →</a> · <a href="/first-author/">First-Author Publications →</a></p>
 
-{% include institutions.liquid %}
+
 
 {% include collaborators.liquid %}
+
+{% include institutions.liquid %}
