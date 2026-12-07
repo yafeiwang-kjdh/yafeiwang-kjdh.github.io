@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-07",
   "scholar_url": "https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en",
-  "scholar_paper_count": 52,
+  "scholar_paper_count": 53,
   "undated_count": 1,
-  "citations": 356,
+  "citations": 380,
   "scope": "Google Scholar records including preprints and submissions. Exclude the alternate-title XL-MIMO duplicate. Include undated SMPE in the total only, not in an invented publication year.",
   "yearly": [
     {
@@ -40,14 +40,14 @@
     },
     {
       "year": 2026,
-      "papers_including_preprints": 24,
+      "papers_including_preprints": 25,
       "published": 14,
       "first_or_cofirst": 3,
       "other_authorship": 11,
-      "citations": 256
+      "citations": 280
     }
   ],
-  "source": "CV_PostDoc/figures/publication_metrics/research_metrics_data.json and user-supplied Google Scholar snapshot, 2026-11-29.",
+  "source": "User-supplied Google Scholar snapshot, 2026-12-07; annual citation increase assigned to 2026 as explicitly confirmed by the site owner. Previous annual values preserved.",
   "charts": [
     {
       "id": "papers",
@@ -78,5 +78,5 @@
   ],
   "h_index": 12,
   "i10_index": 16,
-  "annual_citations_as_of": "2026-11-29"
+  "annual_citations_as_of": "2026-12-07"
 }
