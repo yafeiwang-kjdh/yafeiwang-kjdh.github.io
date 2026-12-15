@@ -1,0 +1,222 @@
+.news:has(.gc26-news) :is(td, th) {
+  color: var(--global-text-color);
+}
+.post:has(.gc26) .post-title {
+  font-size: clamp(1.7rem, 5vw, 2.5rem);
+  text-wrap: balance;
+}
+.gc26-news {
+  display: flow-root;
+  padding-bottom: 0.35rem;
+  line-height: 1.48;
+}
+.gc26-preview {
+  display: block;
+  font-size: 1.04rem;
+  font-weight: 600;
+  margin-bottom: 0.22rem;
+  text-wrap: balance;
+}
+.gc26-preview img {
+  float: right;
+  margin: 0.1rem 0 0.2rem 1rem;
+  width: 27%;
+  height: auto;
+  aspect-ratio: 1.85;
+  object-fit: cover;
+  object-position: 58% 55%;
+  border-radius: 0.3rem;
+}
+.gc26-more {
+  display: block;
+  width: fit-content;
+  font-size: 0.91rem;
+  font-weight: 500;
+  margin-top: 0.26rem;
+}
+.gc26 {
+  line-height: 1.58;
+}
+.gc26 figure {
+  margin: 0;
+}
+.gc26 figcaption {
+  margin-top: 0.46rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--global-text-color-light);
+}
+.gc26-masthead figcaption {
+  padding-right: 0.22rem;
+  text-align: right;
+}
+.gc26-banner {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  overflow: hidden;
+  min-height: 11.5rem;
+  aspect-ratio: 4;
+  width: 100%;
+  border-radius: 0.38rem;
+  background-color: #112a44;
+}
+.gc26-banner .gc26-city,
+.gc26-banner::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 59% 50%;
+  z-index: -2;
+}
+.gc26-banner::before {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(3, 21, 44, 0.91), rgba(3, 21, 44, 0.69) 24%, transparent 58%);
+}
+.gc26 .gc26-banner:hover {
+  text-decoration: none;
+}
+.gc26-event {
+  display: grid;
+  margin-left: 5.3%;
+  color: white;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.42;
+}
+.gc26-event img {
+  width: min(200px, 33vw);
+  height: auto;
+  margin-bottom: 0.9rem;
+}
+.gc26 .gc26-event > span,
+.gc26 .gc26-event > time {
+  color: #fff;
+}
+.gc26-news .gc26-preview > span {
+  color: inherit;
+  font-weight: 600;
+}
+.gc26-session p strong {
+  font-weight: 700;
+}
+.gc26-event time {
+  font-size: 0.9rem;
+}
+.gc26 .gc26-lead {
+  font-size: 1.12rem;
+  margin: 1.2rem 0 1.65rem;
+}
+.gc26-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32%;
+  gap: 2rem;
+  align-items: center;
+  padding: 1.55rem 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+.gc26 h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.55rem;
+  line-height: 1.23;
+  font-weight: 500;
+  text-wrap: balance;
+  scroll-margin-top: 7rem;
+}
+.gc26-feature img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.35rem;
+}
+.gc26-feature p {
+  margin: 0 0 0.75rem;
+}
+.gc26-papers {
+  margin-top: 1.2rem;
+}
+.gc26 .gc26-session {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  gap: 1.35rem;
+  border-top: 1px solid var(--global-divider-color);
+  padding: 1.3rem 0;
+}
+.gc26-when {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.45;
+  gap: 0.2rem;
+  font-size: 0.92rem;
+}
+.gc26-when time {
+  font-weight: 500;
+  font-size: 1rem;
+}
+.gc26-session h3 {
+  font-size: 1.11rem;
+  font-weight: 500;
+  line-height: 1.34;
+  margin: 0 0 0.4rem;
+  text-wrap: pretty;
+}
+.gc26-session p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.52;
+}
+.gc26-session p + h3 {
+  margin-top: 1.3rem;
+}
+.gc26-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  border-top: 1px solid var(--global-divider-color);
+  padding: 1rem 0;
+}
+@media (max-width: 680px) {
+  .gc26-preview img {
+    float: none;
+    width: 100%;
+    aspect-ratio: 3.2;
+    margin: 0 0 0.6rem;
+  }
+  .gc26-banner {
+    min-height: 9.6rem;
+  }
+  .gc26-banner::before {
+    background: linear-gradient(90deg, rgba(3, 21, 44, 0.91), rgba(3, 21, 44, 0.65) 34%, transparent 76%);
+  }
+  .gc26-event {
+    font-size: 0.9rem;
+  }
+  .gc26-event time {
+    font-size: 0.78rem;
+  }
+  .gc26 .gc26-lead {
+    font-size: 1rem;
+  }
+  .gc26-feature,
+  .gc26 .gc26-session {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .gc26-feature figure {
+    width: min(88%, 320px);
+    margin: 0.5rem auto 0;
+  }
+  .gc26-when {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.9rem;
+  }
+}
