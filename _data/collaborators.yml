@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-10-21"
+checked_on: "2026-12-15"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -42,23 +42,6 @@ people:
       checked_on: "2026-10-21"
     scholar_order: 3
     supervisor_role: CSC Visiting Ph.D. Supervisor
-  - name: Shi Jin
-    title: Professor · Vice President
-    affiliation: Southeast University
-    honors: []
-    scholar: https://scholar.google.com/citations?user=xGkd6qwAAAAJ&hl=en
-    sources:
-      - https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm
-    profile: https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm
-    avatar: /media/collaborators/xGkd6qwAAAAJ.jpg
-    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=xGkd6qwAAAAJ&citpid=2
-    ieee:
-      grade: Fellow
-      label: IEEE Fellow
-      source: https://arxiv.org/pdf/2606.06293
-      evidence: 2026 paper byline
-      checked_on: "2026-10-21"
-    scholar_order: 4
   - name: Symeon Chatzinotas
     title: Full Professor · Head of SIGCOM
     affiliation: SnT, University of Luxembourg
@@ -74,6 +57,23 @@ people:
       label: IEEE Fellow
       source: https://vbn.aau.dk/ws/portalfiles/portal/780660988/Open_Acces_Article.pdf
       evidence: 2025 IEEE Transactions on Communications paper byline
+      checked_on: "2026-10-21"
+    scholar_order: 4
+  - name: Shi Jin
+    title: Professor · Vice President
+    affiliation: Southeast University
+    honors: []
+    scholar: https://scholar.google.com/citations?user=xGkd6qwAAAAJ&hl=en
+    sources:
+      - https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm
+    profile: https://www.seu.edu.cn/2021/0714/c28449a378109/page.htm
+    avatar: /media/collaborators/xGkd6qwAAAAJ.jpg
+    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=xGkd6qwAAAAJ&citpid=2
+    ieee:
+      grade: Fellow
+      label: IEEE Fellow
+      source: https://arxiv.org/pdf/2606.06293
+      evidence: 2026 paper byline
       checked_on: "2026-10-21"
     scholar_order: 5
   - name: Dirk Slock
@@ -92,25 +92,7 @@ people:
       source: https://www.eurecom.fr/publication/8323/download/comsys-publi-8323.pdf
       evidence: "Author manuscript: Joint Channel Estimation and Signal Detection for AFDM Transmission with Time-Domain Pilot Arrangement"
       checked_on: "2026-10-21"
-    scholar_order: 11
-  - name: Wei Xu
-    title: Professor
-    affiliation: Southeast University
-    honors:
-      - IET Fellow
-    scholar: https://scholar.google.com/citations?user=lNWf6Z4AAAAJ&hl=en
-    sources:
-      - https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
-    profile: https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
-    avatar: /media/collaborators/lNWf6Z4AAAAJ.jpg
-    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=lNWf6Z4AAAAJ&citpid=7
-    ieee:
-      grade: Fellow
-      label: IEEE Fellow
-      source: https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
-      evidence: Southeast University official biography
-      checked_on: "2026-10-21"
-    scholar_order: 17
+    scholar_order: 10
   - name: Jiangzhou Wang
     title: Professor (SEU) / Emeritus Professor (Kent)
     affiliation: Southeast University / University of Kent
@@ -130,7 +112,25 @@ people:
       source: https://www.kent.ac.uk/engineering-and-digital-design/people/736/wang-jiangzhou
       evidence: "Kent official profile: IEEE Fellow, 2017"
       checked_on: "2026-10-21"
-    scholar_order: 18
+    scholar_order: 17
+  - name: Wei Xu
+    title: Professor
+    affiliation: Southeast University
+    honors:
+      - IET Fellow
+    scholar: https://scholar.google.com/citations?user=lNWf6Z4AAAAJ&hl=en
+    sources:
+      - https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
+    profile: https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
+    avatar: /media/collaborators/lNWf6Z4AAAAJ.jpg
+    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=lNWf6Z4AAAAJ&citpid=7
+    ieee:
+      grade: Fellow
+      label: IEEE Fellow
+      source: https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
+      evidence: Southeast University official biography
+      checked_on: "2026-10-21"
+    scholar_order: 19
   - name: Tony Q.S. Quek
     title: Chair Professor · Associate Provost
     affiliation: Singapore University of Technology and Design
@@ -148,7 +148,7 @@ people:
       source: https://www.sutd.edu.sg/profile/tony-quek
       evidence: "SUTD official profile: IEEE Fellow, 2018"
       checked_on: "2026-10-21"
-    scholar_order: 20
+    scholar_order: 21
   - name: Vu Nguyen Ha
     title: Research Scientist
     affiliation: SnT, University of Luxembourg
@@ -165,7 +165,7 @@ people:
       source: https://vbn.aau.dk/ws/portalfiles/portal/780660988/Open_Acces_Article.pdf
       evidence: 2025 IEEE Transactions on Communications paper byline
       checked_on: "2026-10-21"
-    scholar_order: 9
+    scholar_order: 8
   - name: Li You
     title: Professor
     affiliation: Southeast University
@@ -182,7 +182,7 @@ people:
       source: https://arxiv.org/pdf/2406.09053
       evidence: 2024 author manuscript, published in 2025
       checked_on: "2026-10-21"
-    scholar_order: 10
+    scholar_order: 9
   - name: Zhili Sun
     title: Chair Professor of Communication Networking
     affiliation: University of Surrey
@@ -199,7 +199,7 @@ people:
       source: https://www.surrey.ac.uk/people/zhili-sun
       evidence: "Surrey official profile: SMIEEE"
       checked_on: "2026-10-21"
-    scholar_order: 13
+    scholar_order: 12
   - name: Christos G. Tsinos
     title: Associate Professor
     affiliation: National and Kapodistrian University of Athens
@@ -233,7 +233,7 @@ people:
       source: https://www.unibo.it/sitoweb/alessandro.vanelli/cv
       evidence: Bologna official CV
       checked_on: "2026-10-21"
-    scholar_order: 19
+    scholar_order: 16
   - name: Xinping Yi
     title: Professor
     affiliation: Southeast University
@@ -267,7 +267,7 @@ people:
       source: https://orbilu.uni.lu/bitstream/10993/58652/1/Accepted_manuscript_localization_OJCOMS.pdf
       evidence: IEEE Open Journal of the Communications Society author biography
       checked_on: "2026-10-21"
-    scholar_order: 12
+    scholar_order: 11
   - name: Yu Han
     title: Professor
     affiliation: Southeast University
@@ -284,7 +284,7 @@ people:
       source: https://pureadmin.qub.ac.uk/ws/portalfiles/portal/521109202/Toward_Extra_Large_Scale_MIMO_New_Channel_Properties_and_Low_Cost_Designs.pdf
       evidence: IEEE Transactions on Communications author biography
       checked_on: "2026-10-21"
-    scholar_order: 16
+    scholar_order: 15
   - name: Hongwei Hou
     title: ""
     affiliation: Southeast University
@@ -334,6 +334,7 @@ people:
       evidence: 2024 paper byline; current grade unverified following graduation in 2025
       checked_on: "2026-10-21"
       caveat: Current grade not publicly verified.
+    # Last verified 2026-10-21. No current Scholar rank on 2026-12-15.
     scholar_order: 8
   - name: Jiayang Wan
     title: Ph.D. Student
@@ -350,6 +351,6 @@ people:
       source: https://arxiv.org/pdf/2608.27973
       evidence: 2026 paper byline
       checked_on: "2026-10-21"
-    scholar_order: 15
+    scholar_order: 13
 display_order: Supervisors first; then IEEE Fellow (including Life Fellow), Senior Member, Member, and student grades; Google Scholar order within
   each group.
