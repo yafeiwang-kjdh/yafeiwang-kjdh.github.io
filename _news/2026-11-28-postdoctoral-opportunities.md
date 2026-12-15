@@ -2,6 +2,7 @@
 layout: post
 title: Seeking postdoctoral opportunities for 2027
 date: 2026-11-28
+pinned: true
 inline: true
 ---
 
