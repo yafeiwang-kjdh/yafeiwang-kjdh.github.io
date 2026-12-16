@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-12-15"
+checked_on: "2026-12-16"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -40,7 +40,7 @@ people:
       source: https://www.kth.se/profile/otterste
       evidence: KTH official biography
       checked_on: "2026-10-21"
-    scholar_order: 3
+    scholar_order: 2
     supervisor_role: CSC Visiting Ph.D. Supervisor
   - name: Symeon Chatzinotas
     title: Full Professor · Head of SIGCOM
@@ -199,7 +199,7 @@ people:
       source: https://www.surrey.ac.uk/people/zhili-sun
       evidence: "Surrey official profile: SMIEEE"
       checked_on: "2026-10-21"
-    scholar_order: 12
+    scholar_order: 11
   - name: Christos G. Tsinos
     title: Associate Professor
     affiliation: National and Kapodistrian University of Athens
@@ -267,7 +267,7 @@ people:
       source: https://orbilu.uni.lu/bitstream/10993/58652/1/Accepted_manuscript_localization_OJCOMS.pdf
       evidence: IEEE Open Journal of the Communications Society author biography
       checked_on: "2026-10-21"
-    scholar_order: 11
+    scholar_order: 12
   - name: Yu Han
     title: Professor
     affiliation: Southeast University
@@ -300,7 +300,7 @@ people:
       source: https://arxiv.org/pdf/2603.20621
       evidence: 2026 paper byline
       checked_on: "2026-10-21"
-    scholar_order: 2
+    scholar_order: 3
   - name: Yiming Zhu
     title: ""
     affiliation: Southeast University
