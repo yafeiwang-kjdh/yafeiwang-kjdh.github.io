@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "scholar_url": "https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en",
   "scholar_paper_count": 54,
   "undated_count": 1,
@@ -47,7 +47,7 @@
       "citations": 293
     }
   ],
-  "source": "Google Scholar profile and annual citation chart, retrieved on 2026-12-16. The 2022 zero is from the earlier snapshot.",
+  "source": "Google Scholar profile and annual citation chart, retrieved on 2026-12-17. The 2022 zero is from the earlier snapshot.",
   "charts": [
     {
       "id": "papers",
@@ -68,5 +68,5 @@
   ],
   "h_index": 12,
   "i10_index": 17,
-  "annual_citations_as_of": "2026-12-16"
+  "annual_citations_as_of": "2026-12-17"
 }
