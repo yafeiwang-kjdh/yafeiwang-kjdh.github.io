@@ -422,11 +422,9 @@
   ],
   "count_coverage": {
     "reviewed": 57,
-    "total": 58,
-    "missing_papers": [
-      "wang058"
-    ],
-    "checked_on": "2026-12-21"
+    "total": 57,
+    "missing_papers": [],
+    "checked_on": "2026-12-23"
   },
   "qs_source": "https://www.econ.muni.cz/media/4280186/2027-qs-world-university-rankings.pdf"
 }
