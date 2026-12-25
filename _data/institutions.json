@@ -63,9 +63,10 @@
         "wang054",
         "wang055",
         "wang056",
-        "wang057"
+        "wang057",
+        "wang059"
       ],
-      "verified_paper_count": 57,
+      "verified_paper_count": 58,
       "qs_2027_rank": 335,
       "previous_order": 0
     },
@@ -122,9 +123,10 @@
         "wang050",
         "wang051",
         "wang052",
-        "wang053"
+        "wang053",
+        "wang059"
       ],
-      "verified_paper_count": 47,
+      "verified_paper_count": 48,
       "qs_2027_rank": null,
       "previous_order": 11
     },
@@ -159,9 +161,10 @@
         "wang052",
         "wang053",
         "wang054",
-        "wang055"
+        "wang055",
+        "wang059"
       ],
-      "verified_paper_count": 26,
+      "verified_paper_count": 27,
       "qs_2027_rank": 376,
       "previous_order": 1
     },
@@ -226,6 +229,32 @@
       "previous_order": 3
     },
     {
+      "name": "Yonsei University",
+      "url": "https://www.yonsei.ac.kr/",
+      "logo": "/assets/img/institutions/yonsei.png",
+      "logo_source": "https://www.yonsei.ac.kr/sites/en_sc/images/common/header_logo2.png",
+      "paper_keys": [
+        "wang042",
+        "wang059"
+      ],
+      "verified_paper_count": 2,
+      "qs_2027_rank": 42,
+      "previous_order": 15
+    },
+    {
+      "name": "Singapore University of Technology and Design",
+      "url": "https://www.sutd.edu.sg/",
+      "logo": "/assets/img/institutions/sutd.png",
+      "logo_source": "https://www.sutd.edu.sg/wp-content/uploads/2024/10/SUTDLogo_Dark@2x.png",
+      "paper_keys": [
+        "wang042",
+        "wang059"
+      ],
+      "verified_paper_count": 2,
+      "qs_2027_rank": 266,
+      "previous_order": 5
+    },
+    {
       "name": "China Mobile Group Design Institute",
       "url": "https://www.chinamobile.com/",
       "paper_keys": [
@@ -259,18 +288,6 @@
       "verified_paper_count": 1,
       "qs_2027_rank": 26,
       "previous_order": 17
-    },
-    {
-      "name": "Yonsei University",
-      "url": "https://www.yonsei.ac.kr/",
-      "logo": "/assets/img/institutions/yonsei.png",
-      "logo_source": "https://www.yonsei.ac.kr/sites/en_sc/images/common/header_logo2.png",
-      "paper_keys": [
-        "wang042"
-      ],
-      "verified_paper_count": 1,
-      "qs_2027_rank": 42,
-      "previous_order": 15
     },
     {
       "name": "University of British Columbia",
@@ -345,18 +362,6 @@
       "previous_order": 14
     },
     {
-      "name": "Singapore University of Technology and Design",
-      "url": "https://www.sutd.edu.sg/",
-      "logo": "/assets/img/institutions/sutd.png",
-      "logo_source": "https://www.sutd.edu.sg/wp-content/uploads/2024/10/SUTDLogo_Dark@2x.png",
-      "paper_keys": [
-        "wang042"
-      ],
-      "verified_paper_count": 1,
-      "qs_2027_rank": 266,
-      "previous_order": 5
-    },
-    {
       "name": "National and Kapodistrian University of Athens",
       "url": "https://www.uoa.gr/",
       "logo": "/assets/img/institutions/athens.png",
@@ -421,10 +426,10 @@
     "Peng Cheng Laboratory"
   ],
   "count_coverage": {
-    "reviewed": 57,
-    "total": 57,
+    "reviewed": 58,
+    "total": 58,
     "missing_papers": [],
-    "checked_on": "2026-12-23"
+    "checked_on": "2026-12-25"
   },
   "qs_source": "https://www.econ.muni.cz/media/4280186/2027-qs-world-university-rankings.pdf"
 }

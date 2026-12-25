@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-12-19"
+checked_on: "2026-12-25"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -148,7 +148,7 @@ people:
       source: https://www.sutd.edu.sg/profile/tony-quek
       evidence: "SUTD official profile: IEEE Fellow, 2018"
       checked_on: "2026-10-21"
-    scholar_order: 21
+    scholar_order: 20
   - name: Vu Nguyen Ha
     title: Research Scientist
     affiliation: SnT, University of Luxembourg
