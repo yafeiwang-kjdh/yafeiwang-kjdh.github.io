@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-12-25"
+checked_on: "2026-12-26"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -40,25 +40,8 @@ people:
       source: https://www.kth.se/profile/otterste
       evidence: KTH official biography
       checked_on: "2026-10-21"
-    scholar_order: 2
-    supervisor_role: CSC Visiting Ph.D. Supervisor
-  - name: Symeon Chatzinotas
-    title: Full Professor · Head of SIGCOM
-    affiliation: SnT, University of Luxembourg
-    honors: []
-    scholar: https://scholar.google.com/citations?user=6jeAUkoAAAAJ&hl=en
-    sources:
-      - https://www.uni.lu/snt-en/people/symeon-chatzinotas/
-    profile: https://www.uni.lu/snt-en/people/symeon-chatzinotas/
-    avatar: /media/collaborators/6jeAUkoAAAAJ.jpg
-    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=6jeAUkoAAAAJ&citpid=3
-    ieee:
-      grade: Fellow
-      label: IEEE Fellow
-      source: https://vbn.aau.dk/ws/portalfiles/portal/780660988/Open_Acces_Article.pdf
-      evidence: 2025 IEEE Transactions on Communications paper byline
-      checked_on: "2026-10-21"
     scholar_order: 3
+    supervisor_role: CSC Visiting Ph.D. Supervisor
   - name: Shi Jin
     title: Professor · Vice President
     affiliation: Southeast University
@@ -74,6 +57,23 @@ people:
       label: IEEE Fellow
       source: https://arxiv.org/pdf/2606.06293
       evidence: 2026 paper byline
+      checked_on: "2026-10-21"
+    scholar_order: 2
+  - name: Symeon Chatzinotas
+    title: Full Professor · Head of SIGCOM
+    affiliation: SnT, University of Luxembourg
+    honors: []
+    scholar: https://scholar.google.com/citations?user=6jeAUkoAAAAJ&hl=en
+    sources:
+      - https://www.uni.lu/snt-en/people/symeon-chatzinotas/
+    profile: https://www.uni.lu/snt-en/people/symeon-chatzinotas/
+    avatar: /media/collaborators/6jeAUkoAAAAJ.jpg
+    avatar_source: https://scholar.googleusercontent.com/citations?view_op=view_photo&user=6jeAUkoAAAAJ&citpid=3
+    ieee:
+      grade: Fellow
+      label: IEEE Fellow
+      source: https://vbn.aau.dk/ws/portalfiles/portal/780660988/Open_Acces_Article.pdf
+      evidence: 2025 IEEE Transactions on Communications paper byline
       checked_on: "2026-10-21"
     scholar_order: 5
   - name: Dirk Slock
@@ -199,7 +199,7 @@ people:
       source: https://www.surrey.ac.uk/people/zhili-sun
       evidence: "Surrey official profile: SMIEEE"
       checked_on: "2026-10-21"
-    scholar_order: 11
+    scholar_order: 12
   - name: Christos G. Tsinos
     title: Associate Professor
     affiliation: National and Kapodistrian University of Athens
@@ -267,7 +267,7 @@ people:
       source: https://orbilu.uni.lu/bitstream/10993/58652/1/Accepted_manuscript_localization_OJCOMS.pdf
       evidence: IEEE Open Journal of the Communications Society author biography
       checked_on: "2026-10-21"
-    scholar_order: 12
+    scholar_order: 13
   - name: Yu Han
     title: Professor
     affiliation: Southeast University
@@ -351,6 +351,6 @@ people:
       source: https://arxiv.org/pdf/2608.27973
       evidence: 2026 paper byline
       checked_on: "2026-10-21"
-    scholar_order: 13
+    scholar_order: 11
 display_order: Supervisors first; then IEEE Fellow (including Life Fellow), Senior Member, Member, and student grades; Google Scholar order within
   each group.
