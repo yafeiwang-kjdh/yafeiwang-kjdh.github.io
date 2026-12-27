@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-12-26"
+checked_on: "2026-12-27"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -40,7 +40,7 @@ people:
       source: https://www.kth.se/profile/otterste
       evidence: KTH official biography
       checked_on: "2026-10-21"
-    scholar_order: 3
+    scholar_order: 2
     supervisor_role: CSC Visiting Ph.D. Supervisor
   - name: Shi Jin
     title: Professor · Vice President
@@ -58,7 +58,7 @@ people:
       source: https://arxiv.org/pdf/2606.06293
       evidence: 2026 paper byline
       checked_on: "2026-10-21"
-    scholar_order: 2
+    scholar_order: 3
   - name: Symeon Chatzinotas
     title: Full Professor · Head of SIGCOM
     affiliation: SnT, University of Luxembourg
