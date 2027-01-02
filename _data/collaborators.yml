@@ -3,7 +3,7 @@
 # Pin Wenjin Wang, then Bjorn Ottersten. Sort others by IEEE group, then scholar_order.
 # Fellow == Life Fellow; Graduate Student Member == Student Member for grouping.
 # NEVER renumber scholar_order from the displayed array positions.
-checked_on: "2026-12-27"
+checked_on: "2027-01-02"
 order_source: https://scholar.google.com/citations?user=zOmbLjQAAAAJ&hl=en
 people:
   - name: Wenjin Wang
@@ -130,7 +130,7 @@ people:
       source: https://radio.seu.edu.cn/2023/1025/c19937a469624/page.htm
       evidence: Southeast University official biography
       checked_on: "2026-10-21"
-    scholar_order: 19
+    scholar_order: 18
   - name: Tony Q.S. Quek
     title: Chair Professor · Associate Provost
     affiliation: Singapore University of Technology and Design
@@ -148,7 +148,7 @@ people:
       source: https://www.sutd.edu.sg/profile/tony-quek
       evidence: "SUTD official profile: IEEE Fellow, 2018"
       checked_on: "2026-10-21"
-    scholar_order: 20
+    scholar_order: 19
   - name: Vu Nguyen Ha
     title: Research Scientist
     affiliation: SnT, University of Luxembourg
@@ -199,7 +199,7 @@ people:
       source: https://www.surrey.ac.uk/people/zhili-sun
       evidence: "Surrey official profile: SMIEEE"
       checked_on: "2026-10-21"
-    scholar_order: 12
+    scholar_order: 11
   - name: Christos G. Tsinos
     title: Associate Professor
     affiliation: National and Kapodistrian University of Athens
@@ -267,7 +267,7 @@ people:
       source: https://orbilu.uni.lu/bitstream/10993/58652/1/Accepted_manuscript_localization_OJCOMS.pdf
       evidence: IEEE Open Journal of the Communications Society author biography
       checked_on: "2026-10-21"
-    scholar_order: 13
+    scholar_order: 12
   - name: Yu Han
     title: Professor
     affiliation: Southeast University
@@ -351,6 +351,6 @@ people:
       source: https://arxiv.org/pdf/2608.27973
       evidence: 2026 paper byline
       checked_on: "2026-10-21"
-    scholar_order: 11
+    scholar_order: 13
 display_order: Supervisors first; then IEEE Fellow (including Life Fellow), Senior Member, Member, and student grades; Google Scholar order within
   each group.
